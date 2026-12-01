@@ -1,4 +1,4 @@
-# 📊 Superstore Sales & Profit Analysis Dashboard
+# 📊 Superstore Sales Dashboard
 
 A beginner Power BI project focused on cleaning, transforming,
 exploring, and visualizing Superstore order data. The report presents
